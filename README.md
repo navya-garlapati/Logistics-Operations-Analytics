@@ -130,4 +130,4 @@ Visakhapatnam, Andhra Pradesh, India
 
 **LinkedIn:** [Connect with me](https://www.linkedin.com/in/navya-garlapati-291865276)
 
-LinkedIn: [Connect with me](https://www.linkedin.com/in/navya-garlapati-291865276)
+
