@@ -101,19 +101,19 @@ These comparisons helped me understand where logistics performance was stronger 
 
 ### Advanced Excel – MIS Summary
 
-![Excel MIS Summary](Screenshots/Excel/01_Excel_MIS_Summary.png)
+![Excel MIS Summary](Screenshots/Excel/01_Excel_MIS_Summary.png.png)
 
 ### SQL Server – Database Relationships
 
-![SQL Database Relationships](Screenshots/SQL/00_Database_Relationships.png)
+![SQL Database Relationships](Screenshots/SQL/00_Database_Relationships.png.png)
 
 ### Power BI – Operations Overview
 
-![Power BI Operations Overview](Screenshots/Power-BI/01_PowerBI_Operations_Overview.png)
+![Power BI Operations Overview](Screenshots/Power-BI/Operations_Overview.png.png)
 
 ### Power BI – Detailed Analysis
 
-![Power BI Detailed Analysis](Screenshots/Power-BI/02_PowerBI_Detailed_Analysis.png)
+![Power BI Detailed Analysis](Screenshots/Power-BI/Detailed_Analysis.png.png)
 
 ## Project Files
 
