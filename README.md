@@ -119,6 +119,7 @@ These comparisons helped me understand where logistics performance was stronger 
 
 The repository includes the following files:
 
+- `Dataset/Logistics dataset original.xlsx` – Original fictional logistics dataset containing six worksheets.
 - `Logistics_Analytics_Queries.sql` – SQL queries used in the project.
 - `Logistics_Excel_Analysis.xlsx` – Excel analysis and MIS reports.
 - `Logistics_Operations_Dashboard.pbix` – Power BI dashboard.
